@@ -1,5 +1,7 @@
 # Vocal Time Counter
 
+> **Note:** this repository lives on [Tangled](https://tangled.org/pixilie.net/vocal-time-counter), GitHub is only a mirror. If you came here from GitHub to open a pull request, it would be even better to open it on [Tangled](https://tangled.org/pixilie.net/vocal-time-counter) if you can.
+
 ## 📊 Overview
 **Vocal Time Counter** is a Discord bot written in **Rust** designed to accurately track the time members spend in voice channels.
 It doesn't just count global time: it also tracks time spent while **muted**, **deafened**, **streaming**, or with a **camera** turned on.
